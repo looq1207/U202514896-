@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>成功案例 - 绿色家园</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Microsoft Yahei', sans-serif;
+            background-color: #f0f9f0;
+            color: #2c5e2e;
+        }
+        header {
+            background: linear-gradient(to right, #4CAF50, #2E7D32);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        nav {
+            background-color: #ffffff;
+            padding: 1rem;
+            margin: 1rem auto;
+            max-width: 1000px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2.5rem;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: #2E7D32;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        nav a:hover {
+            background-color: #e8f5e9;
+            color: #1B5E20;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .content {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .case-slider {
+            margin-top: 2rem;
+            overflow: hidden;
+            border-radius: 15px;
+        }
+        .case-item {
+            display: none;
+            animation: fade 1s;
+        }
+        .case-item.active {
+            display: block;
+        }
+        .case-item img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .case-item .info {
+            padding: 1.5rem;
+            background-color: #f8fff8;
+            margin-top: 1rem;
+            border-radius: 10px;
+        }
+        .case-nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .case-nav button {
+            padding: 0.5rem 1rem;
+            background-color: #e8f5e9;
+            border: none;
+            border-radius: 5px;
+            color: #2E7D32;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .case-nav button.active {
+            background-color: #4CAF50;
+            color: white;
+        }
+        @keyframes fade {
+            from {opacity: 0.4}
+            to {opacity: 1}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🏆 成功案例 - 环保成就激励前行</h1>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="knowledge.html">环保知识</a></li>
+            <li><a href="actions.html">环保行动</a></li>
+            <li><a href="success.html">成功案例</a></li>
+            <li><a href="join.html">加入我们</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <div class="content">
+            <h2>环保成功案例展示</h2>
+            
+            <div class="case-slider">
+                <div class="case-item active">
+                    <div class="info">
+                        <h3>塞罕坝林场建设</h3>
+                        <p>经过三代人的努力，塞罕坝从荒漠变成了百万亩林海，成为全球荒漠化治理的典范。森林覆盖率从11.4%提高到82%，每年可吸收二氧化碳86万吨，释放氧气59万吨。</p>
+                    </div>
+                </div>
+                
+                <div class="case-item">
+                    <div class="info">
+                        <h3>上海垃圾分类实践</h3>
+                        <p>上海实施垃圾分类后，生活垃圾回收利用率从25%提升至40%以上，填埋量减少30%，焚烧量降低15%，有效改善了城市环境。</p>
+                    </div>
+                </div>
+                
+                <div class="case-item">
+                    <div class="info">
+                        <h3>光伏扶贫项目</h3>
+                        <p>中国光伏扶贫项目覆盖22个省份，建设光伏电站超过2.6万个，不仅提供了清洁能源，还帮助数百万贫困户脱贫，实现了环保与扶贫双赢。</p>
+                    </div>
+                </div>
+                
+                <div class="case-item">
+                    <div class="info">
+                        <h3>长江十年禁渔计划</h3>
+                        <p>实施长江十年禁渔后，长江流域的水生生物资源得到显著恢复，江豚、中华鲟等珍稀物种的数量开始回升，长江生态系统逐步修复。</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="case-nav">
+                <button class="active" onclick="showCase(0)">塞罕坝林场</button>
+                <button onclick="showCase(1)">上海垃圾分类</button>
+                <button onclick="showCase(2)">光伏扶贫</button>
+                <button onclick="showCase(3)">长江禁渔</button>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        let currentCase = 0;
+        const cases = document.querySelectorAll('.case-item');
+        const buttons = document.querySelectorAll('.case-nav button');
+        
+        function showCase(index) {
+            cases[currentCase].classList.remove('active');
+            buttons[currentCase].classList.remove('active');
+            
+            currentCase = index;
+            
+            cases[currentCase].classList.add('active');
+            buttons[currentCase].classList.add('active');
+        }
+        
+        // 自动轮播
+        setInterval(() => {
+            let nextCase = (currentCase + 1) % cases.length;
+            showCase(nextCase);
+        }, 5000);
+    </script>
+</body>
+</html>

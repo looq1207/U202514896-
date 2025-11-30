@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>环保行动 - 绿色家园</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Microsoft Yahei', sans-serif;
+            background-color: #f0f9f0;
+            color: #2c5e2e;
+        }
+        header {
+            background: linear-gradient(to right, #4CAF50, #2E7D32);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        nav {
+            background-color: #ffffff;
+            padding: 1rem;
+            margin: 1rem auto;
+            max-width: 1000px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2.5rem;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: #2E7D32;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        nav a:hover {
+            background-color: #e8f5e9;
+            color: #1B5E20;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .content {
+            background-color: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .content h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: #1B5E20;
+            border-bottom: 3px solid #e8f5e9;
+            padding-bottom: 0.5rem;
+        }
+        .intro {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+        .action-item {
+            display: flex;
+            margin-bottom: 3rem;
+            gap: 2rem;
+            align-items: flex-start;
+            background-color: #f8fff8;
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid #4CAF50;
+        }
+        .action-item img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            flex-shrink: 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .action-item .text {
+            flex: 1;
+        }
+        .action-item h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #2E7D32;
+        }
+        .action-item p {
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+        .action-item .tips {
+            background-color: #e8f5e9;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+        .action-item .tips h4 {
+            margin-bottom: 0.5rem;
+            color: #1B5E20;
+        }
+        .action-item .tips ul {
+            margin-left: 1.5rem;
+        }
+        .more-actions {
+            background-color: #f1f8f1;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-top: 2rem;
+        }
+        .more-actions h3 {
+            margin-bottom: 1.5rem;
+            color: #2E7D32;
+        }
+        .more-actions .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .more-actions .grid-item {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+        }
+        .impact {
+            margin-top: 3rem;
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            border-radius: 15px;
+        }
+        .impact h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: #1B5E20;
+        }
+        .impact p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        @media (max-width: 768px) {
+            .action-item {
+                flex-direction: column;
+                text-align: left;
+            }
+            .action-item img {
+                width: 100%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>💪 环保行动 - 从小事做起，从我做起</h1>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="knowledge.html">环保知识</a></li>
+            <li><a href="actions.html">环保行动</a></li>
+            <li><a href="success.html">成功案例</a></li>
+            <li><a href="join.html">加入我们</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <div class="content">
+            <h2>日常环保行动指南</h2>
+            <div class="intro">
+                <p>环保不是一句空洞的口号，而是需要我们落实在日常生活中的具体行动。每一个小小的改变，都能汇聚成保护地球的巨大力量。以下是我们可以轻松做到的环保行动，这些行动不仅能减少对环境的负担，还能帮助我们养成更健康、更可持续的生活方式。</p>
+                <p>据联合国环境规划署的数据显示，如果每个人都能坚持环保生活方式，全球每年可减少约15%的碳排放，这相当于关闭500座大型燃煤电厂。让我们从现在开始，用实际行动守护我们共同的家园。</p>
+            </div>
+            
+            <div class="action-item">
+                <img src="https://images.unsplash.com/photo-1519331379826-f10be5486c6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="节约用电">
+                <div class="text">
+                    <h3>节约用电，绿色照明</h3>
+                        <h4>实用小贴士：</h4>
+                        <ul>
+                            <li>使用智能电表监控家庭用电情况，找出用电大户</li>
+                            <li>安装太阳能充电器为小型电子设备供电</li>
+                            <li>在用电高峰期（18:00-22:00）尽量避免使用大功率电器</li>
+                            <li>定期清洁电器设备，保持良好散热可提高使用效率</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-item">
+                <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="绿色出行">
+                <div class="text">
+                    <h3>绿色出行，减少碳足迹</h3>
+                    <div class="tips">
+                        <h4>实用小贴士：</h4>
+                        <ul>
+                            <li>使用共享单车或共享电动车完成"最后一公里"出行</li>
+                            <li>加入或创建拼车群组，与同事、邻居共享出行</li>
+                            <li>选择混合动力或纯电动汽车作为代步工具</li>
+                            <li>利用手机应用规划最优出行路线，避开拥堵路段</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-item">
+                <img src="https://img95.699pic.com/photo/60036/8442.jpg_wh860.jpg" alt="减少塑料使用">
+                <div class="text">
+                    <h3>拒绝塑料污染，使用可持续替代品</h3>
+                    <div class="tips">
+                        <h4>实用小贴士：</h4>
+                        <ul>
+                            <li>准备一套便携餐具，避免使用一次性餐具</li>
+                            <li>购买大包装产品，减少包装材料使用</li>
+                            <li>选择可重复使用的硅胶食品袋替代保鲜袋</li>
+                            <li>参与社区的塑料回收计划，正确分类塑料垃圾</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="action-item">
+                <img src="https://tse1-mm.cn.bing.net/th/id/OIP-C.76Z6HthulagPkpb5hsoGpAAAAA?w=284&h=189&c=7&r=0&o=7&dpr=2&pid=1.7&rm=3" alt="水资源保护">
+                <div class="text">
+                    <h3>珍惜水资源，节约用水</h3>
+                    <div class="tips">
+                        <h4>实用小贴士：</h4>
+                        <ul>
+                            <li>安装节水阀和低流量水龙头，减少用水量</li>
+                            <li>使用水盆洗手洗脸，而不是流水冲洗</li>
+                            <li>给植物浇水选择清晨或傍晚，减少水分蒸发</li>
+                            <li>选择耐旱植物，减少花园灌溉需求</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="impact">
+                <h3>你的行动，影响深远</h3>
+                <p>环保行动的价值不仅在于其直接的环境效益，更在于它所传递的理念和引发的连锁反应。当你选择环保生活方式时，你不仅在减少自己的环境足迹，还在影响身边的人，推动社会形成可持续发展的共识。每一个环保行动都是对地球的承诺，都是对未来的投资。让我们携手共进，用每一天的小小行动，构筑一个更绿色、更美好的明天。</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

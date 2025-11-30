@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>绿色家园 - 首页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Microsoft Yahei', sans-serif;
+            background-color: #f0f9f0;
+            color: #2c5e2e;
+        }
+        header {
+            background: linear-gradient(to right, #4CAF50, #2E7D32);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        nav {
+            background-color: #ffffff;
+            padding: 1rem;
+            margin: 1rem auto;
+            max-width: 1000px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2.5rem;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: #2E7D32;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        nav a:hover {
+            background-color: #e8f5e9;
+            color: #1B5E20;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+        .main-content {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .main-content img {
+            width: 100%;
+            border-radius: 10px;
+            margin: 1.5rem 0;
+        }
+        .sidebar {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .sidebar .card {
+            background-color: #e8f5e9;
+            padding: 1rem;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            nav ul {
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>绿色家园 - 共建美好生态</h1>
+        <p>用行动守护地球，让绿色永续发展</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="knowledge.html">环保知识</a></li>
+            <li><a href="actions.html">环保行动</a></li>
+            <li><a href="success.html">成功案例</a></li>
+            <li><a href="join.html">加入我们</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <main class="main-content">
+            <h2>欢迎来到绿色家园</h2>
+            <p>地球是我们共同的家园，保护环境是每个人的责任。在这里，我们分享环保知识，展示环保行动，记录成功案例，邀请你一起加入环保行列！</p>
+            <img src="https://img95.699pic.com/photo/40129/3194.jpg_wh860.jpg" alt="绿色森林">
+            <p>从减少一次性用品的使用，到参与垃圾分类；从节约水电，到种植绿植，每一个小小的行动，都能汇聚成改变世界的力量。让我们携手共建天蓝、地绿、水清的美丽家园！</p>
+        </main>
+        
+        <aside class="sidebar">
+            <div class="card">
+                <h3>🌍 环保小贴士</h3>
+                <p>使用可重复使用的水杯，减少塑料瓶使用</p>
+            </div>
+            <div class="card">
+                <h3>🌿 植树行动</h3>
+                <p>3月12日 植树节公益植树活动</p>
+            </div>
+            <div class="card">
+                <h3>📊 环保数据</h3>
+                <p>每节约1度电，可减少1千克二氧化碳排放</p>
+            </div>
+        </aside>
+    </div>
+    
+</body>
+</html>

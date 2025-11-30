@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>加入我们 - 绿色家园</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Microsoft Yahei', sans-serif;
+            background-color: #f0f9f0;
+            color: #2c5e2e;
+        }
+        header {
+            background: linear-gradient(to right, #4CAF50, #2E7D32);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        nav {
+            background-color: #ffffff;
+            padding: 1rem;
+            margin: 1rem auto;
+            max-width: 1000px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2.5rem;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: #2E7D32;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        nav a:hover {
+            background-color: #e8f5e9;
+            color: #1B5E20;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+        .form-section, .info-section {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        form label {
+            font-weight: bold;
+        }
+        form input, form select, form textarea {
+            padding: 0.8rem;
+            border: 2px solid #e8f5e9;
+            border-radius: 8px;
+            font-family: inherit;
+            width: 100%;
+        }
+        form button {
+            padding: 1rem;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        form button:hover {
+            background-color: #2E7D32;
+        }
+        .volunteer-activities {
+            margin-top: 2rem;
+        }
+        .activity-item {
+            background-color: #e8f5e9;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+        .info-section img {
+            width: 100%;
+            border-radius: 10px;
+            margin: 1.5rem 0;
+        }
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🤝 加入我们 - 成为环保志愿者</h1>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="knowledge.html">环保知识</a></li>
+            <li><a href="actions.html">环保行动</a></li>
+            <li><a href="success.html">成功案例</a></li>
+            <li><a href="join.html">加入我们</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section class="form-section">
+            <h2>志愿者报名</h2>
+            <p>填写以下表单（只是我的一个试验，不会真实给到我这里的）</p>
+            
+            <form>
+                <div>
+                    <label for="name">姓名</label>
+                    <input type="text" id="name" required placeholder="请输入您的姓名">
+                </div>
+                
+                <div>
+                    <label for="phone">联系电话</label>
+                    <input type="tel" id="phone" required placeholder="请输入您的手机号码">
+                </div>
+                
+                <div>
+                    <label for="email">电子邮箱</label>
+                    <input type="email" id="email" required placeholder="请输入您的电子邮箱">
+                </div>
+                
+                <div>
+                    <label for="city">所在城市</label>
+                    <input type="text" id="city" required placeholder="请输入您所在的城市">
+                </div>
+                
+                <button type="submit">提交报名</button>
+            </form>
+        </section>
+        
+        <section class="info-section">
+            <h2>志愿者活动</h2>
+            <div class="volunteer-activities">
+                <div class="activity-item">
+                    <h3>🌳 植树活动</h3>
+                    <p>地点：城市郊野公园</p>
+                </div>
+                
+                <div class="activity-item">
+                    <h3>♻️ 社区垃圾分类宣传</h3>
+                    <p>地点：各社区服务中心</p>
+                </div>
+                
+                <div class="activity-item">
+                    <h3>💧 河流清洁行动</h3>
+                    <p>地点：城市主要河流沿岸</p>
+                </div>
+                
+                <div class="activity-item">
+                    <h3>📚 环保知识讲座</h3>
+                    <p>地点：各大学</p>
+                </div>
+            </div>
+        </section>
+        
+    </div>
+</body>
+</html>
